@@ -3,7 +3,7 @@
 
 package:
   name: r-dendextend
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: be3c150c0ca460bb9181a906215244da92fe556e6bbfe1a6841398b45b5d2701
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
